@@ -32,6 +32,7 @@ function raizQuadrada() {
         // a caixinha aparece no resultado
         document.querySelector('.container-resultado').style.display = 'block';
         document.getElementById('numero').focus(); 
+        document.getElementById('btn-limpar').style.display="inline-block";
         return; // Para o código aqui se houver erro
     }
 
@@ -53,6 +54,8 @@ function raizQuadrada() {
 
     // Caixinha branca aparece para mostrar o resultado de sucesso
     document.querySelector('.container-resultado').style.display = 'block';
+    //mostra o botão de limpar
+    document.getElementById('btn-limpar').style.display="inline-block";  
 }
 // função de limpar campos
 function limpar() {
@@ -65,6 +68,7 @@ function limpar() {
    localStorage.removeItem("ultimaRaiz");
    document.getElementById('numero').focus();
    document.querySelector('.container-resultado').style.display = 'none';    // esconde caixinha branca
+    document.getElementById('btn-limpar').style.display="none";              // esconde o botão de limpar
 }
 // função de modo noturno
 function toggleDarkMode() {
