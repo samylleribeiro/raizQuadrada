@@ -5,6 +5,7 @@ if (raizSalva) {
     document.getElementById("resultado").innerHTML = raizSalva;
     // Garante que a caixinha branca aparece se houver histórico salvo
     document.querySelector('.container-resultado').style.display = 'block';
+    document.getElementById('btn-limpar').style.display="inline-block";
 }
 let modoSalvo = localStorage.getItem("modoEscuro");
 if (modoSalvo === "ativado") {
